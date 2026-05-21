@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "piano-note-detector"
+version = "0.1.0"
+description = "Gradio UI to estimate the nearest piano note from microphone or uploaded audio"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "gradio>=5.0,<6",
+    "numpy>=1.26,<3",
+    "scipy>=1.11,<2",
+]
+
+[tool.setuptools]
+py-modules = ["app", "chord_detect", "piano_keyboard", "pitch_detect", "qwerty_piano", "synth_audio"]
